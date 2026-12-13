@@ -1,0 +1,11 @@
+{
+  "categories": [
+    {
+      "id": "nba",
+      "name": "NBA team facts",
+      "path": "nba/index.json",
+      "teams": 19,
+      "facts": 3790
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "category": "nba",
+  "format": {
+    "json": "{team, source, facts:[{num, text}]}",
+    "txt": "NUM|text, one fact per line"
+  },
+  "teams_loaded": 19,
+  "teams_total": 30,
+  "facts_total": 3790,
+  "teams": [
+    {
+      "team": "ATL",
+      "facts": 200,
+      "json": "ATL.json",
+      "txt": "ATL.txt",
+      "bytes_json": 32872,
+      "bytes_txt": 29320
+    },
+    {
+      "team": "BKN",
+      "facts": 190,
+      "json": "BKN.json",
+      "txt": "BKN.txt",
+      "bytes_json": 33264,
+      "bytes_txt": 29910
+    },
+    {
+      "team": "BOS",
+      "facts": 200,
+      "json": "BOS.json",
+      "txt": "BOS.txt",
+      "bytes_json": 35842,
+      "bytes_txt": 32269
+    },
+    {
+      "team": "CHA",
+      "facts": 200,
+      "json": "CHA.json",
+      "txt": "CHA.txt",
+      "bytes_json": 34062,
+      "bytes_txt": 30552
+    },
+    {
+      "team": "CHI",
+      "facts": 200,
+      "json": "CHI.json",
+      "txt": "CHI.txt",
+      "bytes_json": 36032,
+      "bytes_txt": 32487
+    },
+    {
+      "team": "CLE",
+      "facts": 200,
+      "json": "CLE.json",
+      "txt": "CLE.txt",
+      "bytes_json": 36712,
+      "bytes_txt": 33244
+    },
+    {
+      "team": "DEN",
+      "facts": 200,
+      "json": "DEN.json",
+      "txt": "DEN.txt",
+      "bytes_json": 33039,
+      "bytes_txt": 29538
+    },
+    {
+      "team": "GSW",
+      "facts": 200,
+      "json": "GSW.json",
+      "txt": "GSW.txt",
+      "bytes_json": 35719,
+      "bytes_txt": 32182
+    },
+    {
+      "team": "MEM",
+      "facts": 200,
+      "json": "MEM.json",
+      "txt": "MEM.txt",
+      "bytes_json": 33969,
+      "bytes_txt": 30457
+    },
+    {
+      "team": "MIA",
+      "facts": 200,
+      "json": "MIA.json",
+      "txt": "MIA.txt",
+      "bytes_json": 36052,
+      "bytes_txt": 32519
+    },
+    {
+      "team": "MIL",
+      "facts": 200,
+      "json": "MIL.json",
+      "txt": "MIL.txt",
+      "bytes_json": 35043,
+      "bytes_txt": 31508
+    },
+    {
+      "team": "MIN",
+      "facts": 200,
+      "json": "MIN.json",
+      "txt": "MIN.txt",
+      "bytes_json": 34323,
+      "bytes_txt": 30810
+    },
+    {
+      "team": "NYK",
+      "facts": 200,
+      "json": "NYK.json",
+      "txt": "NYK.txt",
+      "bytes_json": 33917,
+      "bytes_txt": 30373
+    },
+    {
+      "team": "ORL",
+      "facts": 200,
+      "json": "ORL.json",
+      "txt": "ORL.txt",
+      "bytes_json": 33759,
+      "bytes_txt": 30241
+    },
+    {
+      "team": "PHI",
+      "facts": 200,
+      "json": "PHI.json",
+      "txt": "PHI.txt",
+      "bytes_json": 36562,
+      "bytes_txt": 33095
+    },
+    {
+      "team": "PHX",
+      "facts": 200,
+      "json": "PHX.json",
+      "txt": "PHX.txt",
+      "bytes_json": 37234,
+      "bytes_txt": 33773
+    },
+    {
+      "team": "POR",
+      "facts": 200,
+      "json": "POR.json",
+      "txt": "POR.txt",
+      "bytes_json": 38533,
+      "bytes_txt": 35062
+    },
+    {
+      "team": "UTA",
+      "facts": 200,
+      "json": "UTA.json",
+      "txt": "UTA.txt",
+      "bytes_json": 38333,
+      "bytes_txt": 34875
+    },
+    {
+      "team": "WAS",
+      "facts": 200,
+      "json": "WAS.json",
+      "txt": "WAS.txt",
+      "bytes_json": 33286,
+      "bytes_txt": 29774
+    }
+  ],
+  "missing": [
+    "DAL",
+    "DET",
+    "HOU",
+    "IND",
+    "LAC",
+    "LAL",
+    "NOP",
+    "OKC",
+    "SAC",
+    "SAS",
+    "TOR"
+  ]
+}
